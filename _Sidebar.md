@@ -4,3 +4,5 @@
   - [[SKOSMOS stack]]
   - [[Workflow orchestrator]]
   - [[Microservices]]
+* Deployment
+  - [[Deployment checklist]] 
