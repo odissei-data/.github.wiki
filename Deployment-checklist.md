@@ -12,7 +12,7 @@ In each tab, we have the following colums:
 * Column C is for 'Additional remarks'. Info that can be of use while testing.  
 * Column D (and further) contains the test result. If marked green, everything is ok. If marked orange, the result is different than expected. The header of this column indicated the testing date.   
 
-## Often overlooked:
+## Quick checklist for common oversights:
 * Is the 'Add data' button hidden in the navigation bar?
 * Is the OAI-PMH endpoint enabled?
 * Is the correct robots.txt file present, and is there a correct sitemap?
