@@ -9,6 +9,7 @@ The cron job is running on the server that runs the docker containers, so not on
 
 The script on the GitHub repo: [install_sitemap_crontab.sh](https://github.com/odissei-data/odissei-dataverse-stack/blob/master/install_sitemap_crontab.sh). 
 
-This script only needs to be run once. We are migrating our manangement scripts and tools towards ansible, so the script functonality will be replaced at some point by a ansible task.  
+This script only needs to be run once. 
+We are migrating our management scripts and tools towards ansible, so the script functonality will be replaced at some point by an ansible task. 
 
 
