@@ -17,7 +17,7 @@ For more info on how to include translations (+ adding the language switch in th
 ### Translation Workflow
 The translation of the bundle.properties file has been done with the help of Weblate software. A _Weblate_ service for CESSDA members was developed within the SHHOC-EU project. If you upload the file with all English strings, and your file with Dutch strings, it will indicate which string are not yet translated yet. 
 Link to Weblate: https://weblate-sshoc.cessda.eu/projects/dataverse-6-1/-/nl/
-Weblate can be configured to connect to a Github repository, for automatically updating files. This has never worked well, but you can easily downloaded the file with the translation and store it manually somewhere. 
+Weblate can be configured to connect to a Github repository, for automatically updating files. This has never worked well, but you can easily downloaded the file with the translation and store it manually somewhere. To contribute to the translation, you will need a Weblate account and edit permissions for the Weblate project.
 For the smaller metadata blocks, it might be easier to create the translation without Weblate. 
 
 #### Custom Metadata blocks translation
