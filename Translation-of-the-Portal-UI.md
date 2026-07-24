@@ -1,9 +1,9 @@
 ### Available files
 A Dutch translation of the Dataverse User Interface has been made especially for the ODISSEI Portal. There are several files within the Dataverse code that contain UI texts and need a accompanying translation file.
 
-* The bundle.properties file contains most of the UI texts.
+* The bundle_en.properties file contains most of the UI texts.
 * Each metadata block needs a translation file as well. 
-    * Each metadata block also should have a properties file. The properties file should also be translated.
+    * Each metadata block should have a properties file. The properties file should be translated.
 
 For ODISSEI the translated  files are stored in this Github Repository: https://github.com/odissei-data/TranslationDataverseUI. 
 The translation was also saved in the Language Packs repository for the Global dataverse Community Consortium: https://github.com/GlobalDataverseCommunityConsortium/dataverse-language-packs.
@@ -20,6 +20,7 @@ Link to Weblate: https://weblate-sshoc.cessda.eu/projects/dataverse-6-1/-/nl/
 Weblate can be configured to connect to a Github repository, for automatically updating files. This has never worked well, but you can easily downloaded the file with the translation and store it manually somewhere. 
 For the smaller metadata blocks, it might be easier to create the translation without Weblate. 
 
-
+#### Custom Metadata blocks translation
+If a new custom block is created for the Portal, meaning a new .tsv file is added to https://github.com/odissei-data/Custom-Metadata-Blocks,  an accompanying .properties file should be created in this folder: https://github.com/odissei-data/Custom-Metadata-Blocks/tree/main/ResourcesBundles/en_US. The English version of this file should be stored in the [translation repository](https://github.com/odissei-data/TranslationDataverseUI) with a file name such as 'nameblock_en.properties'. A dutch translation should also be stored in this repo, as 'nameblock_nl.properties. 
 
 
