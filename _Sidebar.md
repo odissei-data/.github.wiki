@@ -6,6 +6,7 @@
   - [[Microservices]]
 * Scripts and small components
   - [[sitemap generation]]
+  - [[Translation of the Portal UI]]
 * Deployment
   - [[Deployment checklist]]
   - [[Deployments]]
