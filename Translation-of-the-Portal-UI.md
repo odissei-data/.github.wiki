@@ -8,7 +8,7 @@ A Dutch translation of the Dataverse User Interface has been made especially for
 For ODISSEI the translated  files are stored in this Github Repository: https://github.com/odissei-data/TranslationDataverseUI. 
 The translation was also saved in the Language Packs repository for the Global dataverse Community Consortium: https://github.com/GlobalDataverseCommunityConsortium/dataverse-language-packs.
 
-### Current Status
+### Current Status (August 2026)
 The translation was based on the User Interface of Dataverse version 5.13. For version 6.1, a start has been made to update the translation to this version. As most of the UI is not used by users of the Portal, updating the translation has not been a priority. However, missing translations do create long errors in the logs. For now, the translation has been disabled. 
 
 ### Dataverse Guide on adding translations
