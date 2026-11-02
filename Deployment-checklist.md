@@ -17,3 +17,4 @@ In each tab, we have the following colums:
 * Is the OAI-PMH endpoint enabled?
 * Is the correct robots.txt file present, and is there a correct sitemap?
 * Is the Croissant metadata-export enabled?
+* Should we update the codemeta.json file?
